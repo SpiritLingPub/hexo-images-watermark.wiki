@@ -14,9 +14,9 @@ Welcome to the hexo-images-watermark wiki!
 
 ### libvips
 
-- 将下载的 libvips-8.8.1-win32-x64.tar.gz 文件 放到 C:\Users${your name}\AppData\Roaming\npm-cache_libvips 下
+- 将下载的 libvips-8.9.1-win32-x64.tar.gz 文件 放到 C:\Users${your name}\AppData\Roaming\npm-cache_libvips 下
 - 去淘宝镜像下载对应版本 https://npm.taobao.org/mirrors/sharp-libvips/
-- 或者设置 npm config set sharp_dist_base_url "https://npm.taobao.org/mirrors/sharp-libvips/v8.8.1/"
+- 或者设置 npm config set sharp_dist_base_url "https://npm.taobao.org/mirrors/sharp-libvips/v8.9.1/"
 
 
 ### phantomjs
